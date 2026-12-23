@@ -451,3 +451,6 @@ Owner liked photographic Wan motion sample. Lenovo renders/AdvanceWanR4 obtained
 
 ## 2026-12-23 | Advance Wan R5 — review only
 Owner accepted overall R4 direction subject to voice and wheel fixes. Lenovo AdvanceWanR5 used newly phrased Hamed Neural narration with pauses and pitch treatment (not a voice clone). Approximate first 7s mixed median F0 117 Hz vs R4 126 and references 98–105. DIS interpolation, tracked rotational smoothing, shortened turning segment and receipt insert. 360x640 gray mean absolute frame difference <0.6 across road y420:565 frames 0–119 and yard y335:400 frames 120–203 dropped from 115 to 0 transitions. Not physical RPM verification. FleetOS_Advance_Wan_R5.mp4 SHA256 f2b60220a5ca8b1bb058e6c1e64c90a78d4f68379faebdb94caef475dd5ff6c4 matched. Decode 936 frames 720x1280 39.0 s, -19 LUFS, -2.4 dBTP. VO commercial clearance remains open. No schedule changes or publication.
+
+## 2026-12-23 | Advance voice revision pending
+Owner rejected R5 narration. Preserve picture edit. Profitability original audio stream copied without re-encoding to FleetOS_Profit_Voice_Reference.m4a, matching AAC packets SHA256 756179b442a5fc70800bab271c1a58e7c117db2abdd05b42824d1cbafeb60303. Mixed reference, not isolated narration. No source voice ID identified. No R6 or publication.
